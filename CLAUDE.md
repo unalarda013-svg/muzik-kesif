@@ -18,9 +18,13 @@ obra/superpowers becerileri yüklü. İş türüne göre şunları kullan:
 - Test önce: `test-driven-development`
 - İş bitmeden önce: `verification-before-completion`
 - Kod incelemesi: `requesting-code-review`, gelen yorumlar için `receiving-code-review`
+- Arayüz tasarımı: yeni ekran için `frontend-design`; var olan arayüzü eleştirme / iyileştirme için `impeccable` (ör. `/impeccable critique`, `/impeccable polish`)
+- Uygulamayı tarayıcıda test etme: `webapp-testing`
+- Kısa, eyleme dönük cevap modu: kullanıcı `/i-have-adhd` yazınca açılır, "normal mode" deyince kapanır
 Küçük, tek adımlı işlerde süreç becerilerini zorla çalıştırma; aşağıdaki "Tradeoff" notu geçerli.
 
-Kaynak: obra/superpowers (MIT) — lisans `.claude/lisanslar/` içinde.
+Kaynaklar: obra/superpowers (MIT), anthropics/skills — frontend-design, webapp-testing (Apache 2.0),
+pbakaus/impeccable (Apache 2.0; ajanları `.claude/agents/` içinde), ayghri/i-have-adhd (MIT). Lisanslar `.claude/lisanslar/` içinde.
 
 ---
 
