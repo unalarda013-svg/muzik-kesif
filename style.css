@@ -1,0 +1,34 @@
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--fg:#e8eaf0;--mut:#9aa1b2;--acc:#1ed760;--bad:#ff5c6c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line)}
+h1{font-size:20px;margin:0}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 140px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+label{display:block;margin:12px 0 4px;color:var(--mut);font-size:13px}
+input,select{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:#0c0e12;color:var(--fg);font:inherit}
+button{background:var(--acc);color:#000;border:0;border-radius:999px;padding:10px 18px;font-weight:600;cursor:pointer;font:inherit;font-weight:600}
+button.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.row>*{flex:1;min-width:160px}
+.row>button{flex:0 0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:#232835;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--fg)}
+.chip.on{background:var(--acc);color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#222;cursor:pointer}
+.card .b{padding:10px 12px;flex:1}
+.card .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .a{color:var(--mut);font-size:13px}
+.card .why{color:var(--mut);font-size:12px;margin-top:6px}
+.card .act{display:flex;gap:6px;padding:0 12px 12px}
+.card .act button{padding:6px 10px;font-size:13px;flex:1}
+.mut{color:var(--mut)}
+.status{color:var(--mut);margin:10px 0;min-height:22px}
+code{background:#0c0e12;padding:2px 6px;border-radius:4px}
+ol li{margin-bottom:6px}
+#player{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line)}
+#player iframe{display:block;width:100%;height:80px;border:0}
+a{color:var(--acc)}
